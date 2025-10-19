@@ -1,0 +1,7 @@
+cd web
+git init
+git add .
+git commit -m "Versión web Gallos Emundaca"
+git branch -M main
+git remote add origin https://github.com/<tu_usuario>/gallos-emundaca.git
+git push -u origin main
